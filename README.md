@@ -12,10 +12,11 @@
 
 ## 프로젝트 (최신순)
 
-번호는 PDF의 상세 문서 순서를 따릅니다. 07은 PDF 이후에 추가된 문서입니다.
+번호는 PDF의 상세 문서 순서를 따릅니다. 07 · 08은 PDF 이후에 추가된 문서입니다.
 
 | # | 프로젝트 | 기간 | 역할 | 핵심 |
 |---|---|---|---|---|
+| 08 | [SafeLaw — 개인정보 보호형 생활법률 RAG](projects/08-safelaw-rag.md) | 2026.10 | 1인 · SSAFY AI 코어 프로젝트 2회차 | 외부 호출 전 로컬 마스킹 · 일상어 질문 Top-5 17/17 (초기 10/17) · 인용 원문 검증 · 라벨 전문가 검수 전 |
 | 07 | [사랑의교회 수양회 시스템 2026 리팩토링](projects/07-sarang-retreat-refactor.md) | 2026.10 | 1인 · Claude Code 페어 | 라벨 생성 29.9s → 9.9s · 폼 리렌더 882 → 14 · 실제 DB 검증으로 버그 12건 |
 | 01 | [SSAFY AI 챌린지 — 사진 속 글자 읽기 VQA](projects/01-ssafy-ai-challenge.md) | 2026.08–09 | 5인 팀 · 실험 설계 · 앙상블 | 최종 2위 / 217팀 (Private 0.98093) · 입력 설계로 +2.1%p |
 | 02 | [DEV QUEST — 개발 성장 기록 사이트](projects/02-dev-quest.md) `VIBE CODING` | 2026.08 | 1인 | 재밋특별상 · Codex + ChatGPT(MCP) 분업 |
@@ -26,6 +27,7 @@
 
 ## 관련 저장소
 
+- [ssafy16-safelaw-rag](https://github.com/Jkim1647/ssafy16-safelaw-rag) — SafeLaw 개인정보 보호형 생활법률 RAG (법령 381개 조문 · 판례 50건)
 - [ssafy16-ai-challenge-1](https://github.com/Jkim1647/ssafy16-ai-challenge-1) — SSAFY 16기 AI 챌린지 1차 · 재활용품 VQA (954명 중 18위)
 - [ssafy16-ai-challenge-2](https://github.com/Jkim1647/ssafy16-ai-challenge-2) — SSAFY 16기 AI 챌린지 2차 · 사진 속 글자 읽기 VQA (217팀 중 2위)
 - [sarang-retreat-refactor-notes](https://github.com/Jkim1647/sarang-retreat-refactor-notes) — 수양회 시스템 2026 리팩토링 기록 (코드 비공개, 문서 · 측정값 · 트러블슈팅)
